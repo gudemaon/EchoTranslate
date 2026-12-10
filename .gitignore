@@ -1,0 +1,35 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# ---- Phase 07（V0.1.0 冻结）交付加固 ----
+# Kotlin 构建会话目录
+.kotlin/
+# 开发过程日志与 UI 取证转储（非交付物）
+*.log
+/ui_dump*.xml
+/install_out.txt
+# 签名密钥与凭据（如任何生成本地签名文件，一律不得入库）
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pfx
+
+/.idea/
+/shots/
+/tools/
+/PROJECT_CONTEXT.md
+/prefs_tmp.xml

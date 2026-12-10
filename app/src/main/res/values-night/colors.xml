@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色变体：启动窗/状态栏底色 = 墨色（避免夜间冷启动白闪） -->
+    <color name="launch_background">#FF1A1915</color>
+    <color name="status_bar">#FF1A1915</color>
+</resources>

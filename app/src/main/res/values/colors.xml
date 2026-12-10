@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 启动窗/状态栏底色（Phase 04 日系极简：和纸白）；深色变体见 values-night -->
+    <color name="launch_background">#FFF4F2EC</color>
+    <color name="status_bar">#FFF4F2EC</color>
+</resources>

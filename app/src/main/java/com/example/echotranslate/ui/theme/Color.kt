@@ -1,0 +1,58 @@
+package com.example.echotranslate.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// ── 浅色 · 和纸与抹茶（Phase 04 日系极简：低饱和、纸感底色、墨色文字） ──
+// 主色 = 抹茶绿（低饱和），点缀色 = 柿涩，错误色 = 低饱和砖红
+val Primary40 = Color(0xFF5B7355)
+val OnPrimary40 = Color(0xFFFFFFFF)
+val PrimaryContainer40 = Color(0xFFDEE5D3)
+val OnPrimaryContainer40 = Color(0xFF24301F)
+val Secondary40 = Color(0xFF64705F)
+val OnSecondary40 = Color(0xFFFFFFFF)
+val SecondaryContainer40 = Color(0xFFE2E6DB)
+val OnSecondaryContainer40 = Color(0xFF1D251B)
+val Tertiary40 = Color(0xFF8A5A44)
+val OnTertiary40 = Color(0xFFFFFFFF)
+val TertiaryContainer40 = Color(0xFFEFDCD1)
+val OnTertiaryContainer40 = Color(0xFF3A241A)
+val Error40 = Color(0xFF9C4F35)
+val OnError40 = Color(0xFFFFFFFF)
+val ErrorContainer40 = Color(0xFFF1DCD2)
+val OnErrorContainer40 = Color(0xFF3A1B10)
+val Background40 = Color(0xFFF4F2EC)
+val OnBackground40 = Color(0xFF23221E)
+val Surface40 = Color(0xFFFBFAF6)
+val OnSurface40 = Color(0xFF23221E)
+val SurfaceVariant40 = Color(0xFFE7E4DA)
+// Phase 04-FIX：暖灰加深一档，提升浅色下次级文字/占位符对比度
+val OnSurfaceVariant40 = Color(0xFF615E54)
+val Outline40 = Color(0xFFA8A496)
+val OutlineVariant40 = Color(0xFFDDD9CD)
+
+// ── 深色 · 墨与月抹茶 ──
+val Primary80 = Color(0xFFA9BE9C)
+val OnPrimary80 = Color(0xFF1C2917)
+val PrimaryContainer80 = Color(0xFF33402C)
+val OnPrimaryContainer80 = Color(0xFFCFE0C2)
+val Secondary80 = Color(0xFFB8C2B0)
+val OnSecondary80 = Color(0xFF232B1F)
+val SecondaryContainer80 = Color(0xFF3A4234)
+val OnSecondaryContainer80 = Color(0xFFD5DECC)
+val Tertiary80 = Color(0xFFD8A98F)
+val OnTertiary80 = Color(0xFF3A241A)
+val TertiaryContainer80 = Color(0xFF4E3628)
+val OnTertiaryContainer80 = Color(0xFFEFDCD1)
+val Error80 = Color(0xFFE0A08A)
+val OnError80 = Color(0xFF402013)
+val ErrorContainer80 = Color(0xFF59301F)
+val OnErrorContainer80 = Color(0xFFF0CBBC)
+val Background80 = Color(0xFF1A1915)
+val OnBackground80 = Color(0xFFE6E3D9)
+val Surface80 = Color(0xFF22211C)
+val OnSurface80 = Color(0xFFE6E3D9)
+val SurfaceVariant80 = Color(0xFF35342C)
+// Phase 04-FIX：深色次级文字提亮、发丝线分隔略增可见度，改善暗光可读性
+val OnSurfaceVariant80 = Color(0xFFB3AFA2)
+val Outline80 = Color(0xFF777466)
+val OutlineVariant80 = Color(0xFF45443A)
